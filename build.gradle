@@ -8,7 +8,7 @@ plugins {
 }
 
 group = "net.neoforged"
-version = gradleutils.version.toString()
+version = "6.0.21-patched-3"
 logger.lifecycle('Version: ' + version)
 
 changelog {

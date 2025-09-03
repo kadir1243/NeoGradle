@@ -369,7 +369,7 @@ public class MinecraftUserRepo extends BaseRepo {
             }
 
             String artifact = isPatcher ? (GROUP + ":" + NAME +":" + VERSION + ':' + classifier) :
-                                        ("de.oceanlabs.mcp:mcp_config:" + VERSION + "@zip");
+                                        ("net.neoforged:neoform:" + VERSION + "@zip");
             boolean patcher = isPatcher;
             Patcher last = null;
             while (artifact != null) {

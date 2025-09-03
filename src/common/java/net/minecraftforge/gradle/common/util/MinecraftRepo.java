@@ -144,7 +144,7 @@ public class MinecraftRepo extends BaseRepo {
     }
 
     private File findMcp(String version) throws IOException {
-        Artifact mcp = Artifact.from("de.oceanlabs.mcp:mcp_config:" + version + "@zip");
+        Artifact mcp = Artifact.from("net.neoforged:neoform:" + version + "@zip");
         File zip = cache("versions", version, "mcp.zip");
         if (!zip.exists()) {
             FileUtils.copyFile(MavenArtifactDownloader.manual(project, mcp.getDescriptor(), false), zip);

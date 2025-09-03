@@ -206,7 +206,7 @@ public class MCPRepo extends BaseRepo {
 
     @Nullable
     File getMCP(String version) {
-        return MavenArtifactDownloader.manual(project, "de.oceanlabs.mcp:mcp_config:" + version + "@zip", false);
+        return MavenArtifactDownloader.manual(project, "net.neoforged:neoform:" + version + "@zip", false);
     }
 
     @Nullable
